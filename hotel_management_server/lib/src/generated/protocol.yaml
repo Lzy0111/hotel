@@ -1,0 +1,58 @@
+admin:
+  - getAdminById:
+  - getAllAdmins:
+  - getAdminByUsername:
+  - updateAdmin:
+  - changePassword:
+auth:
+  - loginUser:
+  - loginEmployee:
+  - loginAdmin:
+checkIn:
+  - createCheckIn:
+  - checkOut:
+  - getAllCheckIns:
+  - getCheckInById:
+  - getCheckInByReservationId:
+  - getActiveCheckIns:
+  - updateCheckIn:
+employee:
+  - createEmployee:
+  - getAllEmployees:
+  - getEmployeeById:
+  - updateEmployee:
+  - deleteEmployee:
+hotelInfo:
+  - getHotelInfo:
+  - updateHotelInfo:
+reservation:
+  - createReservation:
+  - getAllReservations:
+  - getReservationsByUserId:
+  - getReservationById:
+  - confirmReservation:
+  - cancelReservation:
+  - updateReservation:
+  - deleteReservation:
+room:
+  - createRoomType:
+  - getAllRoomTypes:
+  - getRoomTypeById:
+  - updateRoomType:
+  - deleteRoomType:
+  - createRoom:
+  - getAllRooms:
+  - getRoomById:
+  - getRoomsByStatus:
+  - updateRoom:
+  - deleteRoom:
+  - getAvailableRooms:
+user:
+  - registerUser:
+  - getAllUsers:
+  - getUserById:
+  - updateUser:
+  - deleteUser:
+  - changePassword:
+greeting:
+  - hello:

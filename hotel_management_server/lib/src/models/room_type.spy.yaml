@@ -1,0 +1,12 @@
+class: RoomType
+table: room_type
+
+fields:
+  name: String
+  description: String?
+  price: double
+  maxOccupancy: int
+  area: double?
+  facilities: String?
+  createdAt: DateTime
+  updatedAt: DateTime

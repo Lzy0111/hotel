@@ -1,0 +1,15 @@
+class: Admin
+table: admin
+fields:
+  username: String
+  password: String
+  realName: String
+  phone: String
+  email: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+indexes:
+  admin_username_unique:
+    fields: username
+    unique: true
+

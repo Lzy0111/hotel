@@ -1,0 +1,7 @@
+class: AuthResult
+
+fields:
+  success: bool
+  message: String
+  userType: String?
+  userId: int?

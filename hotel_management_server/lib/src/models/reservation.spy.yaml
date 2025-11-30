@@ -1,0 +1,15 @@
+class: Reservation
+table: reservation
+
+fields:
+  userId: int?
+  roomId: int
+  checkInDate: DateTime
+  checkOutDate: DateTime
+  status: String
+  guestName: String
+  guestPhone: String
+  notes: String?
+  totalPrice: double
+  createdAt: DateTime
+  updatedAt: DateTime

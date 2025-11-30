@@ -1,0 +1,16 @@
+class: Room
+table: room
+
+fields:
+  roomNumber: String
+  roomTypeId: int
+  status: String
+  floor: int?
+  description: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+
+indexes:
+  room_roomNumber_unique:
+    fields: roomNumber
+    unique: true

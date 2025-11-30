@@ -1,0 +1,16 @@
+class: User
+table: user
+
+fields:
+  username: String
+  password: String
+  realName: String
+  phone: String
+  email: String?
+  createdAt: DateTime
+  updatedAt: DateTime
+
+indexes:
+  user_username_unique:
+    fields: username
+    unique: true

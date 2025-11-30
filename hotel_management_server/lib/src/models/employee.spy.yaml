@@ -1,0 +1,17 @@
+class: Employee
+table: employee
+
+fields:
+  username: String
+  password: String
+  realName: String
+  phone: String
+  email: String?
+  position: String
+  createdAt: DateTime
+  updatedAt: DateTime
+
+indexes:
+  employee_username_unique:
+    fields: username
+    unique: true

@@ -1,0 +1,11 @@
+class: HotelInfo
+table: hotel_info
+
+fields:
+  name: String
+  description: String
+  address: String
+  phone: String
+  email: String?
+  createdAt: DateTime
+  updatedAt: DateTime

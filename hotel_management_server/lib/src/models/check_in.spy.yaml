@@ -1,0 +1,13 @@
+class: CheckIn
+table: check_in
+
+fields:
+  reservationId: int
+  roomId: int
+  checkInTime: DateTime
+  checkOutTime: DateTime?
+  status: String
+  actualGuests: int
+  notes: String?
+  createdAt: DateTime
+  updatedAt: DateTime
